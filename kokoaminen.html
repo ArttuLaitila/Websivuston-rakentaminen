@@ -118,11 +118,52 @@
                 <h3>Virtalähteen asentaminen ja kaapeleiden kytkentä</h3>
                 <p>Virtalähde asennetaan yleensä kotelon alaosaan omaan tilaansa, ja siitä vedetään virtajohdot emolevylle sekä muille komponenteille.</p>
                 <ul>
-                    <li>Jos käytössä on modulaarinen virtalähde, kytke tarvittavat johdot (emolevyn 24-pin, prosessorin 8-pinja näytönohjaimen PCIe-johdot) virtalähteeseen valmiiksi ennen sen työntämistä koteloon.</li>
+                    <li>Jos käytössä on modulaarinen virtalähde, kytke tarvittavat johdot (emolevyn 24-pin, prosessorin 8-pin ja näytönohjaimen PCIe-johdot) virtalähteeseen valmiiksi ennen sen työntämistä koteloon.</li>
                     <li>Aseta virtalähde paikalleen niin, että sen tuuletin osoittaa alaspäin kohti kotelon pohjan pölysuodatinta (tai ylöspäin, jos kotelon pohjassa ei ole tuuletusaukkoja), ja kiinnitä se neljällä ruuvilla kotelon takapaneeliin.</li>
                     <li>Kytke leveä 24-pin ATX-virtajohto emolevyn oikeaan reunaan ja 8-pin (tai 4+4-pin) CPU-virtajohto emolevyn yläkulmaan.</li>
                     <li>Kytke samalla myös kotelon etupaneelin johdot (virtapainike <code>POWER SW</code>, USB- ja ääniliittimet) emolevyn alareunaan manuaalin ohjeiden mukaisesti.</li>
                     <img src="images/psu_guide.jpg" alt="Virtalähteen asennus">
+                </ul>
+            </div>
+        </article>
+        <article class="step-card">
+            <span class="step-number">8</span>
+            <div class="step-content">
+                <h3>Näytönohjaimen asentaminen</h3>
+                <p>Näytönohjain asennetaan emolevyn ylimpään PCIe x16 -liittimeen, kun emolevy ja virtalähde ovat jo paikoillaan ja kaapeleille on tilaa.</p>
+                <ul>
+                    <li>Irrota kotelon takaa näytönohjaimen kohdalta tarvittava määrä laajennuspaikkojen suojalevyjä.</li>
+                    <li>Avaa emolevyn PCIe x16 -liittimen lukitussalpa, se painetaan samaan tapaan alas kuin RAM muistien DIMM slotin salpa.</li>
+                    <li>Paina näytönohjain tasaisesti ja tukevasti suoraan PCIe x16 -liittimeen, kunnes salpa napsahtaa kiinni ja takakiinnike asettuu koteloa vasten.</li>
+                    <img src="images/gpu_case.jpg" alt="Näytönohjaimen asennus">
+                </ul>
+            </div>
+        </article>
+        <article class="step-card">
+            <span class="step-number">9</span>
+            <div class="step-content">
+                <h3>Kaapelinhallinta, kotelon sulkeminen ja ensimmäinen käynnistys</h3>
+                <p>Kun kaikki keskeiset komponentit ja virtajohdot ovat kiinni, on aika viimeistellä kaapelointi, tarkistaa liitännät ja testata koneen käynnistyminen.</p>
+                <ul>
+                    <li>Reititä ylimääräiset kaapelit siististi kotelon kaapelikanaviin ja kiinnitä ne nippusiteillä tai tarranauhoilla niin, ettei mikään johto osu tuulettimien lapoihin.</li>
+                    <li>Tarkista vielä kertaalleen, että muistit, virtajohdot ja näytönohjain ovat kunnolla pohjassa ja ettei kotelon sisään ole jäänyt ylimääräisiä ruuveja tai pakkausmateriaaleja.</li>
+                    <li>Sulje kotelon sivupaneelit, kytke näyttö näytönohjaimeen (ei emolevyn liittimeen, jos käytössä on erillinen näytönohjain), liitä näppäimistö ja virtajohto sekä käännä virtalähteen kytkin päälle.</li>
+                    <li>Käynnistä kone ja paina heti käynnistyksen yhteydessä <code>Del</code>- tai <code>F2</code>-näppäintä päästäksesi BIOS/UEFI-näkymään, jossa voit varmistaa prosessorin, muistien ja tallennusaseman tunnistumisen.</li>
+                    <img src="images/bios.jpg" alt="BIOS">
+                </ul>
+            </div>
+        </article>
+        <article class="step-card">
+            <span class="step-number">10</span>
+            <div class="step-content">
+                <h3>Windowsin asentaminen ja perusasetukset</h3>
+                <p>Kun kone on käynnistynyt ongelmitta ja BIOSissa näkyvät keskeiset komponentit, voidaan asentaa käyttöjärjestelmä ja viimeistellä koneen perusasetukset.</p>
+                <ul>
+                    <li>Liitä boottaava muistitikku joka sisältää windows asennustiedoston ja käynnistä kone uudelleen niin, että se käynnistyy USB-medialta (tarvittaessa emolevyn boot-valikon tai BIOSin kautta).</li>
+                    <li>Valitse kieli ja aikavyöhyke, syötä tuoteavain (tai valitse asennuksen yhteydessä "Minulla ei ole tuoteavainta", jos aktivoit myöhemmin) ja valitse kohdelevyksi varsinainen SSD- tai M.2-asema.</li>
+                    <li>Anna asennuksen edetä loppuun jonka jälkeen kone käynnistyy asennuksen aikana automaattisesti uudelleen, ja asennuksen loppuvaiheessa irrota USB-tikku, kun sitä pyydetään tai asennus on valmis.</li>
+                    <li>Asennuksen jälkeen aja Windows Update, asenna ajurit (erityisesti näytönohjaimen ajuri) ja tarkista näyttöasetuksista oikea resoluutio sekä virkistystaajuus (Hz).</li>
+                    <img src="images/tikkuwindows.jpg" alt="Windows asennus USB tikulta">
                 </ul>
             </div>
         </article>
