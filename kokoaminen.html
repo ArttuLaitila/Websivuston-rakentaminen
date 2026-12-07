@@ -38,7 +38,7 @@
                 </ol>
             </nav>
         </aside>
-        <section class="step-list">
+    <div class="step-list">
             <article id="vaihe-1" class="step-card">
                 <span class="step-number">1</span>
                 <div class="step-content">
@@ -65,7 +65,7 @@
                     <ul>
                         <li>Ota emolevyn prosessori kannasta suoja pois ja avaa lukitus</li>
                         <li>Prosessori kuuluu asettaa varovasti emolevyn kantaan eikä voimaa saa käyttää yhtään, se "putoaa" omalle paikalleen. AMD prosessorin yhdessä neljästä kulmasta on kultainen kolmio, etsi emolevystä kolmio ja aseta ne vastakkain, tällöin prosessori on oikein asennettu. Intel prosessorissa on hahlot joiden pitää kohdata.</li>
-                        <img src="images/intelamd.png" alt="Prosessorien keskeinen ero">
+                        <li><img src="images/intelamd.png" alt="Prosessorien keskeinen ero"></li>
                     </ul>
                 </div>            
             </article>
@@ -73,15 +73,14 @@
                 <span class="step-number">3</span>
                 <div class="step-content">
                     <h3>RAM muistien asennus emolevylle</h3>
-                    <p>RAM muistit asennetaan emolevylle prosessorin viereen omille paikoilleen.
+                    <p>RAM muistit asennetaan emolevylle prosessorin viereen omille paikoilleen.</p>
                     <ul>
                         <li>Avaa ensin DIMM slottien lukitus kummastakin päästä painamalla niitä</li>
                         <li>RAM tikku menee vain yksinpäin paikalleen, sen näkee parhaiten keskellä olevasta hahlosta.</li>
                         <li>Katso emolevysi manuaalista, kuuluuko muistikammat laittaa tiettyihin DIMM slotthein jos sinulla on käytössä muu määrä muistikampoja kuin mikä on maksimi(yleensä 4)</li>
                         <li>Paina muistikammat paikalleen suorassa ja tasaisesti painaen, lukitukset napsahtavat paikalleen ja silloin muistikammat on oikein asennettu</li>
-                        <img src="images/ramohje.png" alt="RAM muistien asennusohje">
+                        <li><img src="images/ramohje.png" alt="RAM muistien asennusohje"></li>
                     </ul>
-                    </p>
                 </div>
             </article>
             <article id="vaihe-4" class="step-card">
@@ -94,7 +93,7 @@
                         <li>Irroita M.2 paikan ruuvi, ellei se ole valmiiksi erillään emolevyn laatikossa.</li>
                         <li>M.2 tikku työnnetään paikalleen ja se jää vähän viistoon ylöspäin.</li>
                         <li>Paina tikkua alaspäin ja tee lopullinen kiinnitys ruuvilla, älä kuitenkaan kiristä liikaa, vain sen verran riittää että tikku pysyy paikoillaan ja saat mahdollisen jäähdytyspalan päälle.</li>
-                    <img src="images/m2ohje.png" alt="M.2 muistin asennus">
+                        <li><img src="images/m2ohje.png" alt="M.2 muistin asennus"></li>
                     </ul>
                 </div>
             </article>
@@ -110,7 +109,7 @@
                         <li>Aseta jähdytin prosessorin päälle niin että ruuvien reijät kohdistuvat ja paina hieman jotta lämpötahna leviää tasaisesti.</li>
                         <li>Kiristä ruuvit tasaisesti ristiin</li>
                         <li>Kinnitä mahdolliset virtapiuhat emolevyltä löytyvään "CPU_FAN" paikkaan, yleensä 3 tai 4 pinninen liitin.</li>  
-                        <img src="images/amdcooler.jpg" alt="Prosessorijäähdyttimen asennus">                  
+                        <li><img src="images/amdcooler.jpg" alt="Prosessorijäähdyttimen asennus"></li>                  
                     </ul>
                 </div>
             </article>
@@ -124,8 +123,8 @@
                     <li>Aseta emolevyn I/O-suojalevy paikalleen kotelon takaosaan, jos se ei ole kiinteästi emolevyssä.</li>
                     <li>Laske emolevy varovasti koteloon niin, että takaliittimet osuvat I/O-aukkoon ja ruuvinreiät kohdistuvat koroketappeihin.</li>
                     <li>Kiinnitä emolevy ruuveilla tasaisesti ristiin edeten, älä kiristä liikaa, jotta emolevy ei taivu.</li>
-                    <img src="images/mobo_guide.jpg" alt="Emolevyn kohdistus koteloon">
-                    <img src="images/motherboard-standoff-holes.jpg" alt="Emolevyn ruuvireijät">
+                    <li><img src="images/mobo_guide.jpg" alt="Emolevyn kohdistus koteloon"></li>
+                    <li><img src="images/motherboard-standoff-holes.jpg" alt="Emolevyn ruuvireijät"></li>
                 </ul>
               
             </div>
@@ -140,7 +139,7 @@
                     <li>Aseta virtalähde paikalleen niin, että sen tuuletin osoittaa alaspäin kohti kotelon pohjan pölysuodatinta (tai ylöspäin, jos kotelon pohjassa ei ole tuuletusaukkoja), ja kiinnitä se neljällä ruuvilla kotelon takapaneeliin.</li>
                     <li>Kytke leveä 24-pin ATX-virtajohto emolevyn oikeaan reunaan ja 8-pin (tai 4+4-pin) CPU-virtajohto emolevyn yläkulmaan.</li>
                     <li>Kytke samalla myös kotelon etupaneelin johdot (virtapainike <code>POWER SW</code>, USB- ja ääniliittimet) emolevyn alareunaan manuaalin ohjeiden mukaisesti.</li>
-                    <img src="images/psu_guide.jpg" alt="Virtalähteen asennus">
+                    <li><img src="images/psu_guide.jpg" alt="Virtalähteen asennus"></li>
                 </ul>
             </div>
         </article>
@@ -153,7 +152,7 @@
                     <li>Irrota kotelon takaa näytönohjaimen kohdalta tarvittava määrä laajennuspaikkojen suojalevyjä.</li>
                     <li>Avaa emolevyn PCIe x16 -liittimen lukitussalpa, se painetaan samaan tapaan alas kuin RAM muistien DIMM slotin salpa.</li>
                     <li>Paina näytönohjain tasaisesti ja tukevasti suoraan PCIe x16 -liittimeen, kunnes salpa napsahtaa kiinni ja takakiinnike asettuu koteloa vasten.</li>
-                    <img src="images/gpu_case.jpg" alt="Näytönohjaimen asennus">
+                    <li><img src="images/gpu_case.jpg" alt="Näytönohjaimen asennus"></li>
                 </ul>
             </div>
         </article>
@@ -167,7 +166,7 @@
                     <li>Tarkista vielä kertaalleen, että muistit, virtajohdot ja näytönohjain ovat kunnolla pohjassa ja ettei kotelon sisään ole jäänyt ylimääräisiä ruuveja tai pakkausmateriaaleja.</li>
                     <li>Sulje kotelon sivupaneelit, kytke näyttö näytönohjaimeen (ei emolevyn liittimeen, jos käytössä on erillinen näytönohjain), liitä näppäimistö ja virtajohto sekä käännä virtalähteen kytkin päälle.</li>
                     <li>Käynnistä kone ja paina heti käynnistyksen yhteydessä <code>Del</code>- tai <code>F2</code>-näppäintä päästäksesi BIOS/UEFI-näkymään, jossa voit varmistaa prosessorin, muistien ja tallennusaseman tunnistumisen.</li>
-                    <img src="images/bios.jpg" alt="BIOS">
+                    <li><img src="images/bios.jpg" alt="BIOS"></li>
                 </ul>
             </div>
         </article>
@@ -181,11 +180,11 @@
                     <li>Valitse kieli ja aikavyöhyke, syötä tuoteavain (tai valitse asennuksen yhteydessä "Minulla ei ole tuoteavainta", jos aktivoit myöhemmin) ja valitse kohdelevyksi varsinainen SSD- tai M.2-asema.</li>
                     <li>Anna asennuksen edetä loppuun jonka jälkeen kone käynnistyy asennuksen aikana automaattisesti uudelleen, ja asennuksen loppuvaiheessa irrota USB-tikku, kun sitä pyydetään tai asennus on valmis.</li>
                     <li>Asennuksen jälkeen aja Windows Update, asenna ajurit (erityisesti näytönohjaimen ajuri) ja tarkista näyttöasetuksista oikea resoluutio sekä virkistystaajuus (Hz).</li>
-                    <img src="images/tikkuwindows.jpg" alt="Windows asennus USB tikulta">
+                    <li><img src="images/tikkuwindows.jpg" alt="Windows asennus USB tikulta"></li>
                 </ul>
             </div>
         </article>
-        </section>
+        </div>
     </div>
 </main>
     <footer class="site-footer">

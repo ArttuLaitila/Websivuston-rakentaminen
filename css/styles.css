@@ -290,8 +290,8 @@ header nav a {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: var (--primary-color);
-  color: var (--dark-color);
+  background-color: var(--primary-color);
+  color: var(--dark-color);
   font-weight: bold;
   font-size: 1.1rem;
   border-radius: 50%;
