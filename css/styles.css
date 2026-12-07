@@ -1,7 +1,6 @@
 :root {
   --primary-color: #0284c7; /* Kirkas tekninen sininen (otsikot) */
   --secondary-color: #f8fafc; /* Erittäin vaalea harmaa (sivun tausta) */
-  --accent-color: #f97316; /* Oranssi (huomioväri ja painikkeet) */
   --text-color: #1e293b; /* Tummanharmaa teksti */
   --dark-color: #0f172a; /* Tumma siniharmaa (header ja footer) */
 }
