@@ -1,23 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
 <head>
-    <link rel="stylesheet" href="css/styles.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ilmaisia vinkkejä aloitteleville</title>
+    <title>Vinkit — Näin kasaat tietokoneen itse!</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header>
-    <h1>Tässä muutamia vinkkejä</h1>
-    <nav>
-        <ul>
-            <li><a href="index.html">Etusivu</a></li>
-            <li><a href="kokoaminen.html">Kokoaminen</a></li>
-            <li><a href="komponentit.html">Komponentit</a></li>
-            <li><a href="vinkit.html" class="active">Vinkit</a></li>
-        </ul>
-    </nav>
+        <h1>Näin kasaat tietokoneen itse!</h1>
+        <nav aria-label="Päävalikko">
+            <ul>
+                <li><a href="index.html">Etusivu</a></li>
+                <li><a href="kokoaminen.html">Kokoaminen</a></li>
+                <li><a href="komponentit.html">Komponentit</a></li>
+                <li><a href="vinkit.html" class="active">Vinkit</a></li>
+            </ul>
+        </nav>
     </header>
-    
+
+    <main class="tips-page">
+        <section class="tips-intro">
+            <h2>Vaihekohtaiset vinkit ja nippelitiedot</h2>
+            <p>Tälle sivulle on koottu käytännön huomioita, teknisiä selitteitä ja sudenkuoppia kokoamisoppaan jokaiseen työvaiheeseen.</p>
+        </section>
+
+        <section class="tips-grid" aria-label="Vinkit työvaiheittain">
+            <article class="tip-card">
+                <h3>1. Esivalmistelut</h3>
+                <ul>
+                    <li><strong>Magneettiruuvimeisseli:</strong> Ristipäämeisseli (yleensä PH1 tai PH2) magneettikärjellä auttaa ahtaissa paikoissa. Heikko magneetti ei riko nykyaikaisia tallennuslevyjä.</li>
+                    <li><strong>Korokepalat (<code>standoffs</code>):</strong> Pitää emolevyn erossa kotelon metallirungosta, ettei synny oikosulkua. Varmista, että korokepalat ovat vain emolevyn ruuvireikien kohdalla.</li>
+                    <li><strong>Tilaa käsille:</strong> Irrota molemmat sivupaneelit (ja tarvittaessa etu- tai kattopaneeli) jo ennen osien asennusta.</li></ul>
+                <a href="kokoaminen.html#vaihe-1">Siirry vaiheeseen 1 →</a>
+            </article>
+
+            <article class="tip-card">
+                <h3>2. Prosessori</h3>
+                <ul>
+                    <li><strong>Herkät pinnit:</strong> Monissa uudemmissa AMD- ja Intel-kannoissa kontaktipinnit ovat emolevyn kannassa, eivät itse prosessorissa. Älä koske niihin tai pudota niihin ruuveja.</li>
+                    <li><strong>Kohdistusmerkki:</strong> Prosessorin kulmassa oleva kolmio (AMD) tai hahlot sivuilla (intel) kertovat oikean asennon. Oikein linjattuna prosessori laskeutuu paikoilleen ilman pakottamista.</li>
+                    <li><strong>Lukitussalpa:</strong> Salvan painaminen alas voi vaatia selkeää voimaa ja pitää pientä ääntä, se on normaalia, kun osa on suorassa.</li>
+                </ul>
+                <a href="kokoaminen.html#vaihe-2">Siirry vaiheeseen 2 →</a>
+            </article>
+
+            <article class="tip-card">
+                <h3>3. RAM-muistit</h3>
+                <ul>
+                    <li><strong>Kaksikanavaisuus (dual channel):</strong> Kaksi muistikampaa hyödyntää muistikaistaa tehokkaammin kuin yksi kampa jossa on sama määrä muistia.</li>
+                    <li><strong>Oikeat paikat:</strong> Kahdella kammalla paikat ovat emolevyn ohjekirjan mukaan usein <code>A2</code> ja <code>B2</code> (2. ja 4. paikka prosessorista laskien).</li>
+                    <li><strong>Lovien suunta:</strong> DDR4- ja DDR5-kammoissa lovi on eri kohdassa, ja kampa sopii vain yhteen suuntaan. Paina kumpaakin päätä tasaisesti alaspäin, kunnes lukitus napsahtaa.</li>
+                </ul>
+                <a href="kokoaminen.html#vaihe-3">Siirry vaiheeseen 3 →</a>
+            </article>
+
+            <article class="tip-card">
+                <h3>4. M.2 / tallennus</h3>
+                <ul>
+                    <li><strong>NVMe vs. SATA:</strong> M.2 on liittimen muoto; PCIe/NVMe-asemat ovat tyypillisesti reilusti nopeampia kuin SATA-protokollaa käyttävät M.2-levyt.</li>
+                    <li><strong>Suojakalvo lämpötyynyssä:</strong> Jos emolevyn tai SSD:n jäähdytyssiilessä on lämpötyyny, muista poistaa sen päällä oleva ohut suojakalvo ennen asennusta.</li>
+                    <li><strong>Pienet ruuvit:</strong> M.2-kiinnitysruuvit ovat pieniä ja karkaavat helposti – käsittele niitä rauhallisesti ja vältä ylikiristämistä.</li>
+                </ul>
+                <a href="kokoaminen.html#vaihe-4">Siirry vaiheeseen 4 →</a>
+            </article>
+
+            <article class="tip-card">
+                <h3>5. Jäähdytin</h3>
+                <ul>
+                    <li><strong>Lämpötahnan tehtävä:</strong> Tahna täyttää mikroskooppiset epätasaisuudet prosessorin ja jäähdyttimen pohjan välillä – liika tahna ei paranna jäähdytystä.</li>
+                    <li><strong>Muovikalvo pohjassa:</strong> Tarkista aina ennen asennusta, ettei jäähdyttimen pohjassa ole suojamuovia.</li>
+                    <li><strong>Ilmavirran suunta:</strong> Aseta tornijäähdyttimen tuuletin puhaltamaan kohti kotelon takaosaa (tai ylös), jotta lämmin ilma poistuu luontevasti.</li>
+                </ul>
+                <a href="kokoaminen.html#vaihe-5">Siirry vaiheeseen 5 →</a>
+            </article>
+
+            <article class="tip-card">
+                <h3>6. Emolevy koteloon</h3>
+                <ul>
+                    <li><strong>I/O-pelti:</strong> Jos takaliitinten suojalevy ei ole valmiiksi kiinteä emolevyssä, paina se kotelon aukkoon ennen kuin lasket emolevyn paikalleen.</li>
+                    <li><strong>Ruuvit ensin kevyesti kierteille:</strong> Kiristä ruuvit vasta, kun kaikki ovat paikoillaan, jotta emolevy ei jää jännitykseen.</li>
+                    <li><strong>Etupaneelin liittimet:</strong> Virtakytkimen, resetin ja LEDien johdot ovat pieniä – katso tarvittaessa suunnat (`+` ja `-`) emolevyn kaaviosta.</li>
+                </ul>
+                <a href="kokoaminen.html#vaihe-6">Siirry vaiheeseen 6 →</a>
+            </article>
+
+            <article class="tip-card">
+                <h3>7. Virtalähde ja johdot</h3>
+                <ul>
+                    <li><strong>Älä sekoita modulaarisia johtoja:</strong> Käytä vain kyseisen virtalähteen omia kaapeleita – eri mallien tai valmistajien liitinpinout voi olla erilainen.</li>
+                    <li><strong>CPU vs. PCIe:</strong> Emolevyn CPU-lisävirta ja näytönohjaimen PCIe-virtaliittimet muistuttavat toisiaan, mutta niissä on eri napajärjestys.</li>
+                    <li><strong>80 Plus -merkintä:</strong> Kuvaa virtalähteen hyötysuhdetta tietyllä kuormalla, ei yksinään koko laitteen laatua.</li>
+                </ul>
+                <a href="kokoaminen.html#vaihe-7">Siirry vaiheeseen 7 →</a>
+            </article>
+
+            <article class="tip-card">
+                <h3>8. Näytönohjain</h3>
+                <ul>
+                    <li><strong>Ylin PCIe x16 -paikka:</strong> On yleensä nopein väylä suoraan prosessorille, joten näytönohjain asennetaan sinne.</li>
+                    <li><strong>Peitelevyt irti:</strong> Poista kotelon takaa riittävä määrä laajennuspaikkojen peitelevyjä (usein 2–3 paikkaa) ennen kortin painamista paikoilleen.</li>
+                    <li><strong>Painavan kortin tuki:</strong> Isot näytönohjaimet voivat roikkua – tukijalka tai -rauta auttaa pitämään kortin suorassa.</li>
+                </ul>
+                <a href="kokoaminen.html#vaihe-8">Siirry vaiheeseen 8 →</a>
+            </article>
+
+            <article class="tip-card">
+                <h3>9. Käynnistys ja BIOS</h3>
+                <ul>
+                    <li><strong>Näyttökaapeli oikeaan paikkaan:</strong> Liitä HDMI tai DisplayPort erilliseen näytönohjaimeen, jos sellainen on käytössä.</li>
+                    <li><strong>XMP / EXPO:</strong> Muista ottaa BIOSista käyttöön XMP (Intel) tai EXPO (AMD) -profiili, jotta muistit toimivat luvatulla nopeudella.</li>
+                    <li><strong>Ensikäynnistyksen kesto:</strong> Erityisesti DDR5-kokoonpanoissa ensimmäinen käynnistys voi kestää hetken muistien alustuksen (`memory training`) vuoksi.</li>
+                </ul>
+                <a href="kokoaminen.html#vaihe-9">Siirry vaiheeseen 9 →</a>
+            </article>
+
+            <article class="tip-card">
+                <h3>10. Windowsin asennus</h3>
+                <ul>
+                    <li><strong>Oikea levy käyttöjärjestelmälle:</strong> Valitse asennuksessa nopein SSD-asema; tarvittaessa ylimääräiset tallennuslevyt voi kytkeä vasta asennuksen jälkeen.</li>
+                    <li><strong>Ajurit kuntoon:</strong> Asenna verkon (LAN/Wi-Fi), piirisarjan ja näytönohjaimen ajurit sekä aja Windows Update loppuun.</li>
+                    <li><strong>Viimeistely:</strong> Kun perustoiminnallisuus ja lämmöt on testattu, siisti kaapelit lopullisesti ja asenna sovellukset sekä pelit.</li>
+                </ul>
+                <a href="kokoaminen.html#vaihe-10">Siirry vaiheeseen 10 →</a>
+            </article>
+        </section>
+    </main>
+
+  <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>PC-kokoamisopas</h3>
+                <p>Selkeä ja aloittelijaystävällinen opas oman tietokoneen kokoamiseen vaihe vaiheelta.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Sivut</h4>
+                <ul>
+                    <li><a href="index.html">Etusivu</a></li>
+                    <li><a href="komponentit.html">Komponentit</a></li>
+                    <li><a href="kokoaminen.html">Kokoaminen</a></li>
+                    <li><a href="vinkit.html">Vinkit</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-resources">
+                <h4>Hyödylliset linkit</h4>
+                <ul>
+                    <li><a href="https://pcpartpicker.com" target="_blank" rel="noopener noreferrer">PCpartPicker.com</a></li>
+                    <li><a href="#top">Takaisin ylös ↑</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 PC-kokoamisopas. Kaikki oikeudet pidätetään.</p>
+        </div>
+    </footer>
 </body>
 </html>
